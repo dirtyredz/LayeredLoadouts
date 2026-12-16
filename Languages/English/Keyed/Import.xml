@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <LL_ImportOpen>Import from Compositable Loadouts...</LL_ImportOpen>
+    <LL_ImportTitle>Import from Compositable Loadouts</LL_ImportTitle>
+    <LL_ImportPickFile>Pick a save made with Compositable Loadouts, or its tags kept for other games. The file is only read.</LL_ImportPickFile>
+    <LL_ImportOtherGames>Tags for other games</LL_ImportOtherGames>
+    <LL_ImportNothing>{0} holds no Compositable Loadouts data.</LL_ImportNothing>
+    <LL_ImportBack>Pick another file</LL_ImportBack>
+    <LL_ImportCommit>Import</LL_ImportCommit>
+    <LL_ImportRenameFirst>Rename the highlighted names first</LL_ImportRenameFirst>
+    <LL_ImportConflict>This name is already taken in this game, reserved for an automatic state, or used twice. Rename it to import.</LL_ImportConflict>
+    <LL_ImportProblems>Not imported</LL_ImportProblems>
+    <LL_ImportExcluded>Left behind</LL_ImportExcluded>
+    <LL_ImportStates>States</LL_ImportStates>
+    <LL_ImportTags>Tags</LL_ImportTags>
+    <LL_ImportNoItems>No items</LL_ImportNoItems>
+    <LL_ImportPawns>Pawns</LL_ImportPawns>
+    <LL_ImportPawnsHint>Choose which of your pawns gets each source pawn's tags and state. Unmapped pawns are skipped.</LL_ImportPawnsHint>
+    <LL_ImportSkipPawn>Don't import</LL_ImportSkipPawn>
+    <LL_ImportNoRows>No tags or state</LL_ImportNoRows>
+    <LL_ImportDone>Imported {0} tags and {1} states, and set up {2} pawns.</LL_ImportDone>
+    <LL_ImportNoLoadout>{0} can't hold a loadout, skipped.</LL_ImportNoLoadout>
+    <LL_ImportPanicking>{0} is panicking, so {1} wasn't set. Set it after panic mode ends.</LL_ImportPanicking>
+</LanguageData>

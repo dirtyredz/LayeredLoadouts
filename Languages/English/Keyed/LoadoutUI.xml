@@ -1,0 +1,81 @@
+<LanguageData>
+    <LL_Auto>AUTO</LL_Auto>
+    <LL_Group>Apply to group</LL_Group>
+    <LL_Preview>Preview</LL_Preview>
+    <LL_Manual>Manual states</LL_Manual>
+    <LL_Automatic>Automatic states</LL_Automatic>
+    <LL_ReadOnly>Read only</LL_ReadOnly>
+    <LL_None>No states</LL_None>
+    <LL_Live>Live</LL_Live>
+    <LL_Local>Automatic states stay local.</LL_Local>
+    <LL_Apply>Apply to all on {0} ({1})</LL_Apply>
+    <LL_Paint>Click to toggle roles. Drag to copy manual states. Right-click for map or caravan.</LL_Paint>
+    <LL_Temperature>Automatic states   /   Temperature</LL_Temperature>
+    <LL_State>State</LL_State>
+    <LL_Activate>Activate</LL_Activate>
+    <LL_Clear>Clear</LL_Clear>
+    <LL_Deadband>Between thresholds the current state holds.</LL_Deadband>
+    <LL_Condition>Condition</LL_Condition>
+    <LL_ConditionHint>Read-only states can be used in conditions.</LL_ConditionHint>
+    <LL_Current>Current states</LL_Current>
+    <LL_Blocks>{0} ({1}) blocks {2} ({3})</LL_Blocks>
+    <LL_Layers>Layers</LL_Layers>
+    <LL_Doll>Paper doll</LL_Doll>
+    <LL_Slots>By slot</LL_Slots>
+    <LL_Compare>Compare</LL_Compare>
+    <LL_Blocked>Blocked</LL_Blocked>
+    <LL_Worn>Worn</LL_Worn>
+    <LL_Free>Free</LL_Free>
+    <LL_Layer>Layer</LL_Layer>
+    <LL_Source>Source</LL_Source>
+    <LL_Result>Result</LL_Result>
+    <LL_Empty>Show empty slots</LL_Empty>
+    <LL_Wins>Wins by priority</LL_Wins>
+    <LL_Only>{0} tags only</LL_Only>
+    <LL_Changes>{0} changed slots</LL_Changes>
+    <LL_Isolate>Isolate</LL_Isolate>
+    <LL_NoConflict>No priority conflicts</LL_NoConflict>
+    <LL_Item>Item</LL_Item>
+    <LL_NoSelected>Select a preview state to isolate its tags.</LL_NoSelected>
+    <LL_CompareHint>The first column excludes the isolated state. The middle column shows only tags that require it. The last column uses all selected states.</LL_CompareHint>
+    <LL_Paste>Hold paste and drag over pawns. Identical loadouts are dimmed.</LL_Paste>
+    <LL_AllMaps>All maps   /   Drag to paint</LL_AllMaps>
+    <LL_DeleteShared>This removes the tag from every pawn using it.</LL_DeleteShared>
+    <LL_First>First choice</LL_First>
+    <LL_Fallback>Fallback {0}</LL_Fallback>
+    <LL_Ranked>First available · ranked</LL_Ranked>
+    <LL_Apparel>Apparel</LL_Apparel>
+    <LL_Melee>Melee</LL_Melee>
+    <LL_Ranged>Ranged</LL_Ranged>
+    <LL_Medicine>Medicine</LL_Medicine>
+    <LL_Items>Items</LL_Items>
+    <LL_Textiles>Textiles</LL_Textiles>
+    <LL_Prosthetics>Prosthetics</LL_Prosthetics>
+    <LL_All>All</LL_All>
+    <LL_Researched>Only researched</LL_Researched>
+    <LL_Stored>In storage / carried</LL_Stored>
+    <LL_Search>Search</LL_Search>
+    <LL_Value>Value</LL_Value>
+    <LL_Cancel>Cancel</LL_Cancel>
+    <LL_RequiredItems>Required items   /   Drag to reorder</LL_RequiredItems>
+    <LL_ItemLegend>Item info      /      Customize      /      + Alternative      /      Copy and paste filters</LL_ItemLegend>
+    <LL_ApparelOnly>Apparel only</LL_ApparelOnly>
+    <LL_NonApparel>Non-apparel only</LL_NonApparel>
+    <LL_Results>{0} results</LL_Results>
+    <LL_ResetTemperature>Reset defaults</LL_ResetTemperature>
+    <LL_Order>Cold on &lt; Cold off &lt; Hot off &lt; Hot on. Keeping last valid values.</LL_Order>
+    <LL_KeyHint>Click to bind. Right-click to reset or clear.</LL_KeyHint>
+    <LL_Review>Review changes</LL_Review>
+    <LL_Confirm>Confirm</LL_Confirm>
+    <LL_Deny>Deny</LL_Deny>
+    <LL_AvailableTags>Available tags</LL_AvailableTags>
+    <LL_ShiftSelect>Shift-click to toggle a tag.</LL_ShiftSelect>
+    <LL_SelectCount>Select tags ({0})</LL_SelectCount>
+    <LL_Overview>Loadouts   /   {0} colonists</LL_Overview>
+    <LL_DragMove>Move to {0}   ·   Ctrl copies   ·   Esc cancels</LL_DragMove>
+    <LL_DragCopy>Copy to {0}   ·   Esc cancels</LL_DragCopy>
+    <LL_SatisfyHint>Update the selected colonists’ gear for their active tags.</LL_SatisfyHint>
+    <LL_ExcessHint>Clear excess inventory items for the selected colonists.</LL_ExcessHint>
+    <LL_DragHint>Drag to reorder   ·   Ctrl copies   ·   Esc cancels</LL_DragHint>
+    <LL_SelectionHint>Ctrl to toggle   ·   Shift for range   ·   Double-click to jump</LL_SelectionHint>
+</LanguageData>

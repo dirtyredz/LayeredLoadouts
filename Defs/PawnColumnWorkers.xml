@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <PawnColumnDef>
+    <defName>CL_EditLoadoutState</defName>
+    <label>current loadout</label>
+    <workerClass>LayeredLoadouts.PawnColumnWorker_LoadoutState</workerClass>
+    <sortable>true</sortable>
+  </PawnColumnDef>
+  
+  <PawnColumnDef>
+    <defName>CL_ViewLoadoutState</defName>
+    <label>loadout overview</label>
+    <workerClass>LayeredLoadouts.PawnColumnWorker_TagSummary</workerClass>
+    <sortable>true</sortable>
+  </PawnColumnDef>
+
+</Defs>

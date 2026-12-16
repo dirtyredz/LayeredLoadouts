@@ -1,0 +1,16 @@
+<Analyzer>
+    <LoadoutCompositing>
+        <Methods>
+            <li>LayeredLoadouts.ThinkNode_LoadoutRealisation:TryIssueJobPackage</li>
+            <li>LayeredLoadouts.ThinkNode_LoadoutRealisation:SatisfyLoadoutItemsJob</li>
+            <li>LayeredLoadouts.ThinkNode_LoadoutRealisation:SatisfyLoadoutClothingJob</li>
+            <li>LayeredLoadouts.OptimizeApparel_ApparelScoreGain_Patch:Postfix</li>
+            <li>LayeredLoadouts.BillUtility:Satisfied</li>
+            <li>LayeredLoadouts.FirstUnloadableThing_Patch:ShouldDropThing</li>
+            <li>LayeredLoadouts.Loadout:Desires</li>
+            <li>LayeredLoadouts.Loadout:ApparelStanding</li>
+            <li>LayeredLoadouts.LoadoutManager:ColonistCountFor</li>
+            <li>LayeredLoadouts.Alert_PanicModeActive:GetReport</li>
+        </Methods>
+    </LoadoutCompositing>
+</Analyzer>
